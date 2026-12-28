@@ -34,30 +34,32 @@
   ]
  },
  "2026-12-28": {
-  "titel": "Diese 4 Fristen laufen jetzt ab",
+  "titel": "Schuldet dir jemand Geld von 2023? 4 Fristen, die jetzt ablaufen",
   "stand": "27.12.2026",
   "quellen": [
-   {
-    "titel": "Ihre Vorsorge (dpa), Steuererklärung für 2022",
-    "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/nur-noch-2026-moeglich-steuererklaerung-fuer-2022-einreichen",
-    "aussagen": [
-     "Die freiwillige Steuererklärung für 2022.",
-     "Sie muss bis zum 31. Dezember beim Finanzamt sein. Danach gibt es kein Geld mehr zurück."
-    ]
-   },
    {
     "titel": "§ 199 BGB, Beginn der Verjährung (3 Jahre nach § 195 BGB)",
     "url": "https://www.gesetze-im-internet.de/bgb/__199.html",
     "aussagen": [
-     "Schuldet dir jemand seit 2023 Geld?",
-     "Viele dieser Ansprüche verjähren an Silvester. Eine einfache Mahnung stoppt das nicht."
+     "Nach Silvester kann es zu spät sein.",
+     "Viele Ansprüche aus 2023 verjähren am 31. Dezember."
     ]
    },
    {
     "titel": "IHK Schwerin, Verjährung zum Jahresende",
     "url": "https://www.ihk.de/schwerin/recht/aktuelles/verjaehrungsfristen-jahresende-beachten-6815662",
     "aussagen": [
-     "Viele dieser Ansprüche verjähren an Silvester. Eine einfache Mahnung stoppt das nicht."
+     "Nach Silvester kann es zu spät sein.",
+     "Viele Ansprüche aus 2023 verjähren am 31. Dezember.",
+     "Eine einfache Mahnung stoppt das nicht. Ein gerichtlicher Mahnbescheid schon."
+    ]
+   },
+   {
+    "titel": "Ihre Vorsorge (dpa), Steuererklärung für 2022",
+    "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/nur-noch-2026-moeglich-steuererklaerung-fuer-2022-einreichen",
+    "aussagen": [
+     "Die freiwillige Steuererklärung für 2022.",
+     "Sie muss bis Silvester beim Finanzamt sein. Danach gibt es kein Geld mehr zurück."
     ]
    },
    {
