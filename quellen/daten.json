@@ -85,5 +85,42 @@
     ]
    }
   ]
+ },
+ "2026-12-29": {
+  "titel": "Feuerwerk genau hier? Das kann bis zu 50.000 € kosten",
+  "stand": "29.12.2026",
+  "quellen": [
+   {
+    "titel": "Stadt Nürnberg, Silvester-Feuerwerk (Verbot, Bußgeld, § 46 1. SprengV, § 41 SprengG)",
+    "url": "https://www.nuernberg.de/internet/stadtportal/silvester_feuerwerk.html",
+    "aussagen": [
+     "Das kann bis zu 50.000 € kosten.",
+     "Direkt neben Kirchen, Krankenhäusern, Kinderheimen und Altersheimen ist Feuerwerk verboten.",
+     "Auch neben Häusern, die leicht brennen, zum Beispiel Fachwerk.",
+     "Das gilt in ganz Deutschland, auch ohne Verbotsschild."
+    ]
+   },
+   {
+    "titel": "Stadt Köln, Silvester 2026",
+    "url": "https://www.stadt-koeln.de/artikel/65003/index.html",
+    "aussagen": [
+     "Direkt neben Kirchen, Krankenhäusern, Kinderheimen und Altersheimen ist Feuerwerk verboten."
+    ]
+   },
+   {
+    "titel": "ZDFheute, Wo dürfen Feuerwerke gezündet werden?",
+    "url": "https://www.zdfheute.de/ratgeber/silvester-boeller-verkaufsstart-feuerwerk-100.html",
+    "aussagen": [
+     "Das gilt in ganz Deutschland, auch ohne Verbotsschild."
+    ]
+   },
+   {
+    "titel": "Verbraucherzentrale, Silvester-Feuerwerk",
+    "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/silvesterfeuerwerk-was-ist-erlaubt-und-sicher-114630",
+    "aussagen": [
+     "Viele Städte haben zusätzlich eigene Verbotszonen. Schau vorher auf der Seite deiner Stadt nach."
+    ]
+   }
+  ]
  }
 }
