@@ -122,5 +122,35 @@
     ]
    }
   ]
+ },
+ "2026-12-30a": {
+  "titel": "Hast du noch ein Rezept zu Hause? Ab Januar zahlst du mehr",
+  "stand": "30.12.2026",
+  "quellen": [
+   {
+    "titel": "Pharmazeutische Zeitung, Rezepte im Dezember einlösen",
+    "url": "https://www.pharmazeutische-zeitung.de/rezepte-im-dezember-einloesen-befreiung-neu-beantragen-172303/",
+    "aussagen": [
+     "Dann hol dir das Medikament noch bis zum 31. Dezember.",
+     "Wichtig: Es zählt der Tag, an dem du das Rezept einlöst. Nicht der Tag beim Arzt."
+    ]
+   },
+   {
+    "titel": "Techniker Krankenkasse, Gesundheitsreform: Zuzahlungen ab 2027",
+    "url": "https://www.tk.de/techniker/versicherung/tk-leistungen/gesundheitsreform-2026-2027-zusammenfassung-2221204",
+    "aussagen": [
+     "Ab Januar zahlen gesetzlich Versicherte für Medikamente mindestens 7,50 € dazu, statt bisher 5 €.",
+     "Und maximal 15 €, statt bisher 10 €."
+    ]
+   },
+   {
+    "titel": "Bundesgesundheitsministerium, Fragen und Antworten zum GKV-Beitragssatzstabilisierungsgesetz (Zuzahlungen plus 50 Prozent)",
+    "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/gkv-beitragssatzstabilisierungsgesetz-faq",
+    "aussagen": [
+     "Ab Januar zahlen gesetzlich Versicherte für Medikamente mindestens 7,50 € dazu, statt bisher 5 €.",
+     "Und maximal 15 €, statt bisher 10 €."
+    ]
+   }
+  ]
  }
 }
