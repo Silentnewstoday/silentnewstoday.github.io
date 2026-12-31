@@ -177,5 +177,37 @@
     ]
    }
   ]
+ },
+ "2026-12-31a": {
+  "titel": "Führerschein von 2002 bis 2004? Umtausch nur noch bis 19. Januar",
+  "stand": "31.12.2026",
+  "quellen": [
+   {
+    "titel": "Bundesregierung, Diese Führerscheine müssen umgetauscht werden (22.12.2026)",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574",
+    "aussagen": [
+     "2002, 2003 oder 2004? Dann musst du ihn bis zum 19. Januar umtauschen.",
+     "Ganz ohne Prüfung und ohne Arzt.",
+     "Mitbringen: Personalausweis, Passfoto, alter Führerschein und rund 25 €.",
+     "Zu spät? Dann drohen 10 € Verwarnungsgeld.",
+     "Vor 1953 geboren? Dann hast du bis 2033 Zeit."
+    ]
+   },
+   {
+    "titel": "Fahrerlaubnis-Verordnung, Anlage 8e (Umtauschfristen)",
+    "url": "https://www.buzer.de/Anlage_8e_FeV.htm",
+    "aussagen": [
+     "2002, 2003 oder 2004? Dann musst du ihn bis zum 19. Januar umtauschen.",
+     "Vor 1953 geboren? Dann hast du bis 2033 Zeit."
+    ]
+   },
+   {
+    "titel": "ADAC, Führerschein umtauschen: Alle Fristen",
+    "url": "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/fristen-fuehrerschein-umtausch/",
+    "aussagen": [
+     "Für Lkw und Bus gelten eigene Fristen."
+    ]
+   }
+  ]
  }
 }
