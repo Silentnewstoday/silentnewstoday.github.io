@@ -152,5 +152,30 @@
     ]
    }
   ]
+ },
+ "2026-12-31": {
+  "titel": "Deutschlandticket wird teurer: Musst du zustimmen?",
+  "stand": "31.12.2026",
+  "quellen": [
+   {
+    "titel": "Bundesregierung, Fakten zum Deutschlandticket (Preis ab 1. Januar 2027, Zustimmung bei manchen Abos)",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+    "aussagen": [
+     "Ab Januar kostet es 66,80 € im Monat, statt 63 €.",
+     "Das sind 45,60 € mehr im Jahr. (eigene Rechnung)",
+     "Aber Achtung: Manche Abos laufen nur weiter, wenn du zustimmst."
+    ]
+   },
+   {
+    "titel": "Deutsche Bahn, Deutschland-Ticket: Preis 2027, Zustimmung, Abo reaktivieren",
+    "url": "https://www.bahn.de/angebot/regio/deutschland-ticket",
+    "aussagen": [
+     "Ab Januar kostet es 66,80 € im Monat, statt 63 €.",
+     "Aber Achtung: Manche Abos laufen nur weiter, wenn du zustimmst.",
+     "Fehlt die Zustimmung bei der Bahn, endet dein Abo am 31. Dezember.",
+     "Bis dahin kannst du es im Abo-Portal noch reaktivieren."
+    ]
+   }
+  ]
  }
 }
