@@ -209,5 +209,48 @@
     ]
    }
   ]
+ },
+ "2027-01-01": {
+  "titel": "Stromsteuer sinkt: Wird dein Strom jetzt billiger?",
+  "stand": "01.01.2027",
+  "quellen": [
+   {
+    "titel": "Bundesgesetzblatt 2026 I Nr. 393, Haushaltsbegleitgesetz 2027 (Artikel 15 und 17)",
+    "url": "https://www.recht.bund.de/bgbl/1/2026/393/VO.html",
+    "aussagen": [
+     "Seit dem 1. Januar beträgt die Stromsteuer nur noch 0,1 Cent pro Kilowattstunde.",
+     "Dein Anbieter muss die Steuersenkung weitergeben."
+    ]
+   },
+   {
+    "titel": "Bundesregierung, Stromsteuer sinkt (18.12.2026)",
+    "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/stromsteuer-spritpreisdeckel-2461514",
+    "aussagen": [
+     "Seit dem 1. Januar beträgt die Stromsteuer nur noch 0,1 Cent pro Kilowattstunde."
+    ]
+   },
+   {
+    "titel": "Verbraucherzentrale, Stromsteuersenkung: Wie viel sparen Haushalte wirklich?",
+    "url": "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/stromsteuersenkung-wie-viel-sparen-haushalte-wirklich-127336",
+    "aussagen": [
+     "Allein das spart rund 28 bis 88 € im Jahr.",
+     "Tipp: Lies jetzt deinen Zähler ab und prüfe danach deinen Abschlag."
+    ]
+   },
+   {
+    "titel": "Heilbronner Stimme/dpa, Verivox-Analyse (28.12.2026)",
+    "url": "https://www.stimme.de/wirtschaft/welt/wt/strompreise-gaspreise-2027-jahreswechsel-grundversorgung-preiserhoehung-stromsteuersenkung-energiekosten-verbraucher-deutschland-art-5250709",
+    "aussagen": [
+     "Aber: Gut die Hälfte der Grundversorger erhöht gleichzeitig die Preise."
+    ]
+   },
+   {
+    "titel": "Bundestag, Drucksache 21/9408, Begründung (Seite 121)",
+    "url": "https://dserver.bundestag.de/btd/21/094/2109408.pdf",
+    "aussagen": [
+     "Ausnahme: Verträge mit Festpreis, der auch für Steuern gilt."
+    ]
+   }
+  ]
  }
 }
