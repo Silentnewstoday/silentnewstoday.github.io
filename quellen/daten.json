@@ -252,5 +252,76 @@
     ]
    }
   ]
+ },
+ "2027-01-02a": {
+  "titel": "Krone oder Brücke? Die Kasse zahlt ab 2027 weniger",
+  "stand": "02.01.2027",
+  "quellen": [
+   {
+    "titel": "GKV-Beitragssatzstabilisierungsgesetz, Bundesgesetzblatt 2026 I Nr. 228, Artikel 1 Nummer 22 (29.07.2026)",
+    "url": "https://www.recht.bund.de/bgbl/1/2026/228/VO.html",
+    "aussagen": [
+     "Die gesetzliche Krankenkasse zahlt seit Januar weniger.",
+     "Ohne Bonusheft nur noch 50 statt 60 % der Standardlösung.",
+     "Wurde dein Zuschuss schon 2026 bewilligt? Dann bleibt es beim alten Satz.",
+     "Mit Bonusheft gibt es mehr: 60 % nach 5 Jahren, 65 % nach 10.",
+     "Also jedes Jahr zur Kontrolle gehen."
+    ]
+   },
+   {
+    "titel": "Gemeinsamer Bundesausschuss, Zahnersatz-Beträge ab 1. Januar 2027 (Beschluss vom 17.12.2026)",
+    "url": "https://www.g-ba.de/beschluesse/8221/",
+    "aussagen": [
+     "Die gesetzliche Krankenkasse zahlt seit Januar weniger.",
+     "Ohne Bonusheft nur noch 50 statt 60 % der Standardlösung.",
+     "Beispiel: eine Brücke, ein Zahn fehlt. Bisher gab es 553 €. Jetzt sind es 477 €.",
+     "Wurde dein Zuschuss schon 2026 bewilligt? Dann bleibt es beim alten Satz.",
+     "Mit Bonusheft gibt es mehr: 60 % nach 5 Jahren, 65 % nach 10."
+    ]
+   },
+   {
+    "titel": "Gemeinsamer Bundesausschuss, Festzuschuss-Richtlinie mit den Beträgen für 2026",
+    "url": "https://www.g-ba.de/downloads/62-492-4045/FZ-RL_2025-12-05_iK-2026-01-01.pdf",
+    "aussagen": [
+     "Beispiel: eine Brücke, ein Zahn fehlt. Bisher gab es 553 €. Jetzt sind es 477 €."
+    ]
+   }
+  ]
+ },
+ "2027-01-02": {
+  "titel": "10 € im Monat vom Staat für dein Kind: Wer sie bekommt und wer nicht",
+  "stand": "02.01.2027",
+  "quellen": [
+   {
+    "titel": "Frühstartrentengesetz, Bundesgesetzblatt 2026 I Nr. 371 (11.12.2026)",
+    "url": "https://www.recht.bund.de/bgbl/1/2026/371/VO.html",
+    "aussagen": [
+     "Dann zahlt der Staat 10 € im Monat.",
+     "Ab dem 6. Geburtstag, bis zum 18. Das sind zusammen 1.440 €.",
+     "Aber nicht auf dein Konto. Das Geld ist für die Rente deines Kindes.",
+     "Dafür eröffnest du ein Altersvorsorgedepot für dein Kind.",
+     "Ohne Depot legt der Bund das Geld in Aktien an.",
+     "Verluste sind möglich.",
+     "Und vor 2020 geboren? Diese Kinder bekommen nichts."
+    ]
+   },
+   {
+    "titel": "Verbraucherzentrale, Neue Gesetze 2027",
+    "url": "https://www.verbraucherzentrale.de/node/127791",
+    "aussagen": [
+     "Dann zahlt der Staat 10 € im Monat.",
+     "Dafür eröffnest du ein Altersvorsorgedepot für dein Kind."
+    ]
+   },
+   {
+    "titel": "Verbraucherzentrale Hamburg, Wie funktioniert die Frühstartrente?",
+    "url": "https://www.vzhh.de/themen/finanzen/sparen-geldanlage/wie-funktioniert-die-fruehstartrente",
+    "aussagen": [
+     "Ab dem 6. Geburtstag, bis zum 18. Das sind zusammen 1.440 €.",
+     "Ohne Depot legt der Bund das Geld in Aktien an.",
+     "Und vor 2020 geboren? Diese Kinder bekommen nichts."
+    ]
+   }
+  ]
  }
 }
